@@ -15,6 +15,10 @@ Release-readiness QA assessment of a commercial Telegram automation product: pai
 
 **Start here:** [test report](docs/TEST_REPORT.md) · [test matrix](test-artifacts/TEST_MATRIX.md) · [evidence index](evidence/README.md)
 
+## Execution snapshot
+
+The matrix maps **8 acceptance criteria** to **18 checks**: 3 passed, 5 failed, 9 were blocked, and 1 was not run. Downstream trigger and delivery checks were not counted as passes. Read the [release assessment](docs/TEST_REPORT.md) for the NO-GO rationale.
+
 ## Scope
 
 The assessed flow covers creation of a keyword-triggered Telegram chatbot:
